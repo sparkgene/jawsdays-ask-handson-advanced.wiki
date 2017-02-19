@@ -8,10 +8,6 @@
 - Flash Briefing Skills
     - Alexa Flash Briefing向けSkill。AlexaにはRSSなどの読み上げ機能が備わっており、`Alexa, what's new` と話しかけると、登録されているRSSを拾って来て読み上げてくれます。
 
-このハンズオンでは、`Flash Briefing Skills` を使います。
-
-![Flash Briefing Skill](wiki/images/home/home_01.png)
-
 ## ハンズオンで作るSkill
 
 Echoを利用しているユーザーへどんな用途に利用しているかのアンケートによると、ニュースを読むのに使っているというのが４位でした。  
@@ -19,6 +15,8 @@ https://www.businessinsider.jp/post-851
 
 Alexaには `Alexa Flash Briefing` という機能が備わっており、Alexa Appに登録されている配信元（BBC Newsとか）を有効にして『Alexa, What’s new?』と話しかけるとニュースを喋ってくれます。
 このハンズオンでは`Flash Briefing Skill API` を使って任意のニュースを読み上げてもらえるようにSkillを作成します。
+
+![Flash Briefing Skill](wiki/images/home/home_01.png)
 
 ## まず最初に
 
