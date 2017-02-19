@@ -8,7 +8,7 @@ Skillの設定画面に戻り、`Configuration`をクリックします。
 `Edit`をクリックします。
 ![alexa](images/test2/test2_02.png)
 
-先程コピーしておいたJSONファイルのURLをfeedのURLに貼り付けます。
+先程コピーしておいたJSONファイルのURLをfeedのURLに貼り付け、`Save`をクリックして保存します。
 ![alexa](images/test2/test2_03.png)
 
 ## echosimでもう一度テストします

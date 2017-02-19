@@ -1,9 +1,5 @@
 # JAWS DAYS 2017 ハンズオン alexa skills kit で遊ぼう【応用編】
 
-![Flash Briefing Skill](wiki/images/home/home_01.png)
-
-このハンズオンでは、四角の部分を体験してもらいます。
-
 ## Skillの種類
 - Custom Skills
     - Skillを作ると言ったら、だいたいこれのこと。全部自分でやる代わりに、自由度は高い。
@@ -14,9 +10,11 @@
 
 このハンズオンでは、`Flash Briefing Skills` を使います。
 
+![Flash Briefing Skill](wiki/images/home/home_01.png)
+
 ## ハンズオンで作るSkill
 
-Echoを利用しているユーザーへどんな用途に利用しているかのアンケートによると、ニュースを読むのに使っているというのが４位でした。
+Echoを利用しているユーザーへどんな用途に利用しているかのアンケートによると、ニュースを読むのに使っているというのが４位でした。  
 https://www.businessinsider.jp/post-851
 
 Alexaには `Alexa Flash Briefing` という機能が備わっており、Alexa Appに登録されている配信元（BBC Newsとか）を有効にして『Alexa, What’s new?』と話しかけるとニュースを喋ってくれます。
