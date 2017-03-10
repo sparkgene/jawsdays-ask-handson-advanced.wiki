@@ -1,4 +1,4 @@
-# echosimで動作確認
+## Amazon Developer ConsoleでSkillを修正します
 
 Skillの設定画面に戻り、`Configuration`をクリックします。
 ![alexa](images/test2/test2_01.png)
